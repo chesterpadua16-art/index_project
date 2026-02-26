@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ToToYa Cars</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 120px;
+        }
+        
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #161212;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #635e5e;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        .hero {
+            background: url('https://imgd.aeplcdn.com/642x361/n/cw/ec/194511/camry-exterior-right-front-three-quarter-7.jpeg?isig=0&wm=1&q=75') no-repeat center center/cover;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px black;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .cars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .car-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .car-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .car-card h3 {
+            margin: 20px 0 10px;
+            color: #333;
+        }
+
+        .car-card p {
+            padding: 0 15px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .price {
+            color: #3498db;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: whitesmoke;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            color: #333;
+        }
+
+        .contact-info {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .contact-info p {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ToToYa Store</h1>
+    <p style="font-family: 'Times New Roman', serif;"><i>Move your world</i></p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#cars">Cars</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+    HUSTLE EVERY VICTORY
+</section>
+
+<section id="cars" class="container">
+    <h2 class="section-title">Our Toyota Models</h2>
+    <div class="cars">
+        <div class="car-card">
+            <img src="https://imgd.aeplcdn.com/642x361/n/cw/ec/194511/camry-exterior-right-front-three-quarter-7.jpeg?isig=0&wm=1&q=75" alt="Toyota Camry">
+            <h3>ToToYa Camry</h3>
+            <p>The perfect blend of style and performance.</p>
+            <div class="price">Starting at $25,000</div>
+            <a href="#" class="btn">View Details</a>
+        </div>
+        
+        <div class="car-card">
+            <img src="images/corolla.jpg" alt="Toyota Corolla">
+            <h3>ToToYa Corolla</h3>
+            <p>Reliability meets modern design.</p>
+            <div class="price">Starting at $21,000</div>
+            <a href="#" class="btn">View Details</a>
+        </div>
+        
+        <div class="car-card">
+            <img src="images/highlander.jpg" alt="Toyota Highlander">
+            <h3>ToToYa Highlander</h3>
+            <p>Adventure awaits in this spacious SUV.</p>
+            <div class="price">Starting at $35,000</div>
+            <a href="#" class="btn">View Details</a>
+        </div>
+        
+        <div class="car-card">
+            <img src="images/rav4.jpg" alt="Toyota RAV4">
+            <h3>ToToYa RAV4</h3>
+            <p>Compact yet powerful for any journey.</p>
+            <div class="price">Starting at $28,000</div>
+            <a href="#" class="btn">View Details</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="container">
+    <h2 class="section-title">About ToToYa</h2>
+    <div class="contact-info">
+        <p>ToToYa Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Toyota, Aichi, Japan.</p>
+        <p>In 2017, ToToYa's vehicle production numbered 10.5 million units, making it the largest automobile manufacturer in the world.</p>
+        <p>Our mission is to provide safe, reliable, and innovative vehicles that exceed customer expectations.</p>
+    </div>
+</section>
+
+<section id="contact" class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-info">
+        <p><strong>Phone:</strong> +639921232425</p>
+        <p><strong>Email:</strong> contact@TOTOYA.com</p>
+        <p><strong>Address:</strong> 1738 krusty Crab street</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 ToToYa Cars Store | All Rights Reserved
+</footer>
+
+</body>
+</html>
